@@ -123,12 +123,19 @@ public class Dashboard {
                 "Total:\t\t$4.25\n" +
                 "========================================");
         System.out.println("C:\\Users\\Codeline\\IdeaProjects\\CustomerComplainMgmt");
-        System.out.println("Welcome to Java Programming\n Learn, Practice, Succeed\n Happy Coding!");*/
+        System.out.println("Welcome to Java Programming\n Learn, Practice, Succeed\n Happy Coding!");
 
 
 
 
-        System.out.println("Root\\\n \tDocuments\\\n\t\tresume.pdf\n\t\tletter.doc\n\tPhotos\\\n\t\tvacation.jpg");
+       System.out.println("Root\\\n \tDocuments\\\n\t\tresume.pdf\n\t\tletter.doc\n\tPhotos\\\n\t\tvacation.jpg");
+        System.out.println("    *\n" + "   **\n" + "  ***\n" + " ****\n" +"*****");*/
+
+        System.out.println("========================================");
+        System.out.println("\tMULTIPLICATION TABLE");
+        System.out.println("========================================");
+        System.out.println("1\t2\t3\t4\t5\t6\t7\t8\t9\t10");
+        System.out.println("----------------------------------------");
 
 
 
