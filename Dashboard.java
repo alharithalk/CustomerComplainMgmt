@@ -1,4 +1,5 @@
 import java.sql.SQLOutput;
+import java.util.ArrayList;
 import java.util.Scanner;
 
 public class Dashboard {
@@ -129,16 +130,73 @@ public class Dashboard {
 
 
        System.out.println("Root\\\n \tDocuments\\\n\t\tresume.pdf\n\t\tletter.doc\n\tPhotos\\\n\t\tvacation.jpg");
-        System.out.println("    *\n" + "   **\n" + "  ***\n" + " ****\n" +"*****");*/
+        System.out.println("    *\n" + "   **\n" + "  ***\n" + " ****\n" +"*****");
 
         System.out.println("========================================");
         System.out.println("\tMULTIPLICATION TABLE");
         System.out.println("========================================");
         System.out.println("1\t2\t3\t4\t5\t6\t7\t8\t9\t10");
-        System.out.println("----------------------------------------");
+        System.out.println("----------------------------------------");*/
+
+
+        Scanner inputBuff= new Scanner(System.in);
+        ArrayList<String> customerFeedbacks= new ArrayList<>();
+        int currentFeedbackCount=0;
+        boolean mainRunning=true;
+
+//        for (int currentFeedbackIndex=0;currentFeedbackIndex<customerFeedbacks.length;currentFeedbackIndex++)
+//        {
+//            customerFeedbacks[currentFeedbackIndex]="";
+//        }
+
+        while (mainRunning)
+        {
+            System.out.print("enter [1] for feedback & [2] for dashboard & [3] shutdown:");
+            int userChoice=Integer.parseInt(inputBuff.nextLine());
+
+            if(userChoice==1)
+            {
+                System.out.print("please enter your comment: ");
+                customerFeedbacks.add(inputBuff.nextLine());
+            } else if (userChoice==2) {
+                System.out.println("I have selectd \"2\"");
+                System.out.print("please Enter your pin:");
+                int adminPin =Integer.parseInt(inputBuff.nextLine());
+
+                if(adminPin==242)
+                {
+
+                    for(String currentFeedback:customerFeedbacks )
+                    {
+                        System.out.printf("the feed back is: \"%s%n\" ",currentFeedback);
+
+                    }
+
+
+                }
+                else
+                {
+                    System.out.println("Admin Pin Not correct");
+                }
+            } else if (userChoice==3) {
+                System.out.println("i have selected 3");
+                mainRunning= false;
+
+            }
+            else {
+                System.out.println("wrong!!");
+            }
+        }
+
+
+
+
+
+
+        }
 
 
 
 
     }
-}
+
